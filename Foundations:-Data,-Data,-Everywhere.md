@@ -1,2 +1,4 @@
 # Foundations: Data, Data, Everywhere
-[The Importance of Fair Business Decisions](https://github.com/AbdanulIkhlas/google-data-analytics-note/wiki/The-Importance-of-Fair-Business-Decisions).
+
+### week 5 : <br>
+* [The Importance of Fair Business Decisions](https://github.com/AbdanulIkhlas/google-data-analytics-note/wiki/The-Importance-of-Fair-Business-Decisions).
