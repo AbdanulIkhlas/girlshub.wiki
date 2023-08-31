@@ -30,8 +30,9 @@ write the answer 2 - 3 sentences (40-60 words) in response to each of these qust
 ***
 
 ### Case 3
+an amusement park plans to add new rides to their propperty. First, they need to determiine what kinds of new rides visitors want to the park to build. in order to understand their visitors' interest the park developes a survey
 
-
+they decide to distribute the survey near roller coasters because the lines are long enought that visitor will have time to answer all of the questions. After collecting this survey data they find that most of the respondents want more roller coasters at the park. They conclude that should add more roller coasters, as most their visitors prefer them
 
 consider this scenario: <br>
 what are the examples of fair or unfair practice?  <br>
